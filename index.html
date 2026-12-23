@@ -3,9 +3,11 @@
 <head>
   <style id="tea-reminder">
     body::after {
-      content: "Điểm cao nhớ bao ly trà sữa (từ 8đ trở lên)";
+      content: "Điểm cao cho tôi ly trà tắc";
       position: fixed;
-      right: 12px; bottom: 12px;
+      left: 50%; bottom: 12px;
+      transform: translateX(-50%);
+      width: max-content; text-align: center;
       z-index: 90;
       max-width: calc(100vw - 24px);
       padding: 7px 11px;
